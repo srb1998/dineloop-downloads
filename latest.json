@@ -1,0 +1,14 @@
+{
+  "packageId": "com.dineloop.staff",
+  "versionName": "0.1.0",
+  "versionCode": 1,
+  "signingMode": "test",
+  "apkSha256": "185f038fd2ae6cee1f8eb2bfec41a846734ed6508ffbae4fe040f6ab00e27c7a",
+  "apkSha256Short": "185f038fd2ae",
+  "apkSizeBytes": 1145438,
+  "certSha256": "3367a2b43eaf8d1d4ff7633bb58835c09ce2ac87e50900732dab466e19d5d625",
+  "certSha256Short": "3367a2b43eaf",
+  "commitSha": "82c6d52",
+  "builtAt": "2026-12-26T09:28:39.000Z",
+  "downloadPath": "https://raw.githubusercontent.com/srb1998/dineloop-downloads/main/dineloop-staff.apk"
+}
